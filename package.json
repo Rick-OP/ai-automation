@@ -1,0 +1,36 @@
+{
+  "name": "ai-automation-workflow",
+  "version": "1.0.0",
+  "description": "AI-powered automation workflow showcasing PC task automation with Pinecone vector DB and GPT-4o-mini",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "pinecone",
+    "openai",
+    "gpt-4o-mini",
+    "vector-database",
+    "workflow"
+  ],
+  "author": "rick",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.20.1",
+    "@pinecone-database/pinecone": "^1.1.2",
+    "dotenv": "^16.3.1",
+    "systeminformation": "^5.21.11",
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
